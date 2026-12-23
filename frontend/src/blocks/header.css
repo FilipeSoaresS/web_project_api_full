@@ -1,0 +1,59 @@
+.header {
+  min-height: 120px;
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(84, 84, 84, 0.7);
+}
+
+.header__logo {
+  width: 173px;
+  height: 33px;
+  object-fit: contain;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.header__email,
+.header__link,
+.header__button {
+  color: #fff;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.header__link {
+  text-decoration: none;
+}
+
+.header__button {
+  background: transparent;
+  border: none;
+  color: #a9a9a9;
+  cursor: pointer;
+  padding: 0;
+}
+
+.header__link:hover,
+.header__button:hover {
+  opacity: 0.6;
+}
+
+@media screen and (max-width: 544px) {
+  .header {
+    min-height: 85px;
+  }
+
+  .header__logo {
+    width: 126px;
+    height: 24px;
+    margin: 0 0 0 7px;
+  }
+
+}
